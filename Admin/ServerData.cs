@@ -25,7 +25,7 @@ namespace Console
         public static readonly string ServerDataEndpoint = $"{ServerEndpoint}/serverdata";
 
         // The dictionary used to assign the admins only seen in your mod.
-        public static readonly Dictionary<string, string> LocalAdmins = new Dictionary<string, string>() //non used plus if you want the code again just copy from console(the real console)
+        public static readonly Dictionary<string, string> LocalAdmins = new Dictionary<string, string>() //will never be used unless adem needs to add someone to console but i wont!
         {
            
         };
